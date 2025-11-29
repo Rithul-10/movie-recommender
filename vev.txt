@@ -1,0 +1,9 @@
+step 1:python -m venv venv
+step 2:venv\Scripts\activate
+step 3:streamlit run app.py
+
+
+
+if not working:
+1.Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned-to reactivate venv
+2.venv\Scripts\activate
